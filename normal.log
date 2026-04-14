@@ -1,0 +1,8 @@
+[2026-03-20 09:15:22] User ivan logged in successfully from 192.168.1.45
+[2026-03-20 09:20:10] GET /dashboard HTTP/1.1 status=200
+[2026-03-20 09:25:33] User anna logged in successfully from 192.168.1.78
+[2026-03-20 10:05:12] GET /api/users HTTP/1.1 status=200
+[2026-03-20 10:10:45] POST /login HTTP/1.1 status=200
+[2026-03-20 10:30:01] User ivan logged out from 192.168.1.45
+[2026-03-20 11:00:00] GET /profile HTTP/1.1 status=200
+[2026-03-20 11:15:22] POST /api/update HTTP/1.1 status=200

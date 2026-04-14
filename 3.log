@@ -1,0 +1,8 @@
+[2026-03-20 09:12:33] Failed password for root from 91.202.233.12
+[2026-03-20 09:13:45] ' OR 1=1 -- [SQL injection attempt]
+[2026-03-20 09:14:10] GET /admin.php?cmd=whoami HTTP/1.1
+[2026-03-20 09:15:22] User-Agent: sqlmap/1.8.3
+[2026-03-20 09:16:05] Failed password for admin from 91.202.233.12
+[2026-03-20 09:17:12] Accepted password for root from 91.202.233.12
+[2026-03-20 09:18:33] GET /phpmyadmin/ HTTP/1.1 status=200
+[2026-03-20 09:20:10] MQTT message: {"token":"admin123", "command":"reboot"}
