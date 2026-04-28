@@ -1,3 +1,0 @@
-DROP SCHEMA IF EXISTS shop CASCADE;
-CREATE SCHEMA shop;
-SET search_path = shop;
